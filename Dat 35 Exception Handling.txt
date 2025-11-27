@@ -1,0 +1,177 @@
+Day-35
+
+26/11/2025
+
+Exception Handling :
+
+Exception:
+
+unexpected happened 
+
+An unwanted and unexpected event that disturbs normal flow of the program is called Exception.
+
+Example:
+SleepingException
+TyrePuncheredException
+FileNotFoundEcxeption
+
+it is highly recommended to handle exceptions. the main Objective of Exception handling is graceful(normal) termination of the program.
+
+
+Exception Handling :
+======================================
+handle the unexpected scenario. (alternative ) 
+
+What is the meaning of Exception handling ?
+
+Exception Handling doesn't mean repairing an Exception. we have to define alternative way to continue rest of the program normally this way of defining alternative is nothing but exception handling.
+
+Example:
+
+suppose our programming requirement to read data from remote file locating at London at runtime London file is not available our program should be terminated abnormally.
+
+we have to provide a local file to continue rest of the program normally this way of defining alternative is nothing but exception handling.
+
+***
+Throwable enter Exception 
+Object enter Java.
+
+
+What are Errors?
+Errors in java represent serious problems that applications shouldn't try to catch or handle. They indicate issue with the JVM(Java Virtual Machine) or System-level problems that are beyond control of the application.
+
+
+
+Characteristics of Errors:
+
+
+Occur at runtime.
+Usually indicates serious system-level issues.
+Should not be caught or handled by application code.
+Extend the error class.
+Examples:
+OutOfMemoryError, StackOverFlowError, VirtualMachineError.
+
+
+What are Exceptions?
+==============================
+Exceptions are Events that occur during program exception and disturb the normal flow of instructions, they represent conditions that applications reasonably catch and handle.
+
+Characteristics of Exception:
+
+can occur at compile time or run-time
+can be anticipated and handled by developers.
+Extend the Exception class.
+allow graceful error handling and recovery.
+Examples:
+IOException, SQLException, NumberFormatException.
+
+
+Types of Exceptions:
+================================
+Java Exceptions are categorized into two types.
+
+
+2 types 
+
+1.	Checked Exception
+2.	Unchecked Exception
+
+1.	Checked Exception:
+
+Definition: Exceptions that are checked by compile-time, the compiler ensures that these exceptions either handled or declared.
+
+Characteristics:
+
+1.	must be handled by using try-catch or declaring using throws.
+2.	checked by complier at compile time.
+3.	extend Exception class but not RuntimeException.
+4.	represent recoverable conditions.
+
+
+Common Checked Exceptions:
+
+ClassNotFoundException--> class loading issues.
+InteruptedException--> Thread Interuption.
+CloneNotSupportedException--> Object reflection issues.
+NoSuchElementException--> method reflection issues.
+InstantiationExcpetion--> Object creation issues.
+
+
+Unchecked Exceptions:
+
+Exceptions that occur during runtime and are not checked by compiler.
+
+Characteristics:
+1.	no compile-time checking required.
+2.	extend Runtime Exception class.
+3.	usually indicate programming errors.
+4.	 can be avoided with proper coding practices.
+
+
+common Unchecked Exceptions:
+
+1.	NullPointerException --> accessing null references.
+2.	ArrayIndexOutOfBoundsException --> invalid array accesses.
+3.	IllegalArgumentException --> invalidMethod arguments.
+4.	NumberFormatException --> invalid number conversion.
+5.	ClassCastException --> invalid type casting.
+
+
+Note: RuntimeException and its child classes, Errors and its child classes are unchecked and all the remaining are considered as checked exceptions.
+
+Note: whether exception is checked or unchecked compulsory it should be occur at runtime only there is no chance of occurring any exception at compile time.
+
+partially checked vs fully checked :
+
+a checked exception is said to be fully checked if and only if some of its child classes are checked.
+
+Example:
+1.	IOException
+2.	InterputedException
+
+a checked exception is said to partially checked if and only if some of its child classes are unchecked.
+
+Example:
+
+Exception.
+
+
+Key classes in exception hierarchy:
+
+1.	Throwable Class:
+
+root class for all exceptions and errors.
+
+2. contains methods like getMessage(), printStackTrace(), getCause();
+all exceptions must extend Throwable(directly or indirectly).
+
+Error class:
+
+represent serious system-level problems.
+should not be caught by applications.
+indicates conditions that reasonable applications should not try to catch.
+
+Exception class:
+
+base level for all recoverable exceptions
+divided into checked and unchecked exceptions.
+applications should handle these exceptions.
+
+RuntimeException class:
+
+Base class for unchecked exceptions.
+indicates programming errors that could be avoided.
+no compile time checking required. 
+
+
+
+Keywords for exception handling:
+
+Exception handling in java uses 5 main keywords that work together to manage runtime errors gracefully.
+
+1.	try --> contains code that might throw an exception
+2.	catch --> handles specific types of exceptions
+3.	finally --> executes code regardless of whether an exception occurs. 
+4.	throw --> explicitly throw an exception
+5.	throws --> declares that a method might throw certain exceptions.
